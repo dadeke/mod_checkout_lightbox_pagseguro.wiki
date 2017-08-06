@@ -1,3 +1,0 @@
-# Welcome to the "Checkout Lightbox with PagSeguro" documentation.
-
-Coming soon...
