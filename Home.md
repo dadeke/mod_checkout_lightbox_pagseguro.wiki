@@ -1,3 +1,3 @@
-Welcome to the "Checkout Lightbox with PagSeguro" documentation.
+Welcome to the Checkout Lightbox with PagSeguro wiki!
 
-Coming soon...
+Please refer questions about this module in https://groups.google.com/forum/#!forum/checkout-lightbox-with-pagseguro
